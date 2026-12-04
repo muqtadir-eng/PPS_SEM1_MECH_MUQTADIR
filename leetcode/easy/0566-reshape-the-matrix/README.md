@@ -45,9 +45,9 @@ Output: [[1,2],[3,4]]
 ## Solution
 
 **Language:** C  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 15.7 MB (beats 86.30%)  
-**Submitted:** 2026-12-04T17:35:22.037Z  
+**Runtime:** 1 ms (beats 21.85%)  
+**Memory:** 15.9 MB (beats 31.96%)  
+**Submitted:** 2026-12-04T17:35:57.938Z  
 
 ```c
 int** matrixReshape(int** mat, int matSize, int* matColSize,
